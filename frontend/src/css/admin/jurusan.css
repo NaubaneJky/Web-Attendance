@@ -1,0 +1,231 @@
+.jurusan-page {
+    width: 100%;
+}
+
+.jurusan-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.jurusan-header h1 {
+    margin: 0 0 5px;
+    font-size: 24px;
+}
+
+.jurusan-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+
+/* TABLE */
+
+.jurusan-table {
+    background: white;
+    border: 1px solid #dbe1ea;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.jurusan-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.jurusan-table th {
+    text-align: left;
+    padding: 13px 14px;
+
+    font-size: 12px;
+    color: #64748b;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.jurusan-table td {
+    padding: 13px 14px;
+
+    font-size: 13px;
+
+    border-bottom: 1px solid #eef2f7;
+}
+
+
+/* ACTION */
+
+.actions {
+    display: flex;
+    gap: 7px;
+}
+
+.actions button {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+    border-radius: 6px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+.btn-generate {
+    background: #f0fdf4;
+    color: #16a34a;
+}
+
+.btn-edit {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.btn-delete {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+
+/* STATUS */
+
+.status {
+    padding: 5px 10px;
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    text-transform: capitalize;
+}
+
+.status.aktif {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.status.nonaktif {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.empty {
+    text-align: center;
+    padding: 30px !important;
+    color: #64748b;
+}
+
+
+/* MODAL */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(15, 23, 42, .45);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 1000;
+}
+
+.modal {
+    width: 500px;
+    max-width: calc(100% - 30px);
+
+    background: white;
+    border-radius: 12px;
+
+    overflow: hidden;
+}
+
+.modal-header {
+    padding: 18px 22px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.modal-header button {
+    border: none;
+    background: none;
+
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.modal form {
+    padding: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    padding: 10px;
+
+    border: 1px solid #dbe1ea;
+    border-radius: 7px;
+
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.btn-cancel,
+.btn-save {
+    border: none;
+
+    padding: 10px 16px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+.btn-cancel {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.btn-save {
+    background: #2563eb;
+    color: white;
+}

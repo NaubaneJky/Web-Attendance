@@ -1,0 +1,273 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.sidebar {
+
+    width: 260px;
+
+    min-width: 260px;
+
+    /*
+       Sidebar minimal setinggi layar.
+    */
+
+    min-height: calc(100vh - 70px);
+
+    height: auto;
+
+    flex-shrink: 0;
+
+    background: #1e293b;
+
+    color: #ffffff;
+
+    border-right: 1px solid #334155;
+
+    display: flex;
+
+    flex-direction: column;
+
+    overflow: hidden;
+
+    /*
+       Sticky membuat sidebar tetap terlihat
+       ketika halaman di-scroll.
+    */
+
+    position: sticky;
+
+    top: 70px;
+
+    align-self: flex-start;
+
+    z-index: 900;
+
+    transition:
+        width 0.25s ease,
+        min-width 0.25s ease;
+
+}
+
+
+/* =====================================================
+   COLLAPSED
+===================================================== */
+
+.sidebar.collapsed {
+
+    width: 72px;
+
+    min-width: 72px;
+
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+.sidebar-nav {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    padding: 12px 8px;
+
+    gap: 4px;
+
+}
+
+
+/* =====================================================
+   LINK
+===================================================== */
+
+.sidebar-link {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 48px;
+
+    min-height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 0 16px;
+
+    border-radius: 8px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    flex-shrink: 0;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+
+}
+
+
+/* =====================================================
+   COLLAPSED LINK
+===================================================== */
+
+.sidebar.collapsed .sidebar-link {
+
+    justify-content: center;
+
+    padding: 0;
+
+    gap: 0;
+
+}
+
+
+/* =====================================================
+   ICON
+===================================================== */
+
+.sidebar-link-icon {
+
+    width: 20px;
+
+    min-width: 20px;
+
+    font-size: 18px;
+
+    flex-shrink: 0;
+
+}
+
+
+/* =====================================================
+   HOVER
+===================================================== */
+
+.sidebar-link:hover {
+
+    background: #334155;
+
+    color: #ffffff;
+
+}
+
+
+/* =====================================================
+   ACTIVE
+===================================================== */
+
+.sidebar-link.active {
+
+    background: #2563eb;
+
+    color: #ffffff;
+
+}
+
+
+/* =====================================================
+   ACTIVE INDICATOR
+===================================================== */
+
+.sidebar-link.active::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 50%;
+
+    width: 4px;
+
+    height: 65%;
+
+    background: #ffffff;
+
+    border-radius:
+        0 4px 4px 0;
+
+    transform:
+        translateY(-50%);
+
+}
+
+
+/* =====================================================
+   COLLAPSED ACTIVE INDICATOR
+===================================================== */
+
+.sidebar.collapsed
+.sidebar-link.active::before {
+
+    left: 0;
+
+    width: 3px;
+
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .sidebar {
+
+        width: 72px;
+
+        min-width: 72px;
+
+        top: 70px;
+
+    }
+
+
+    .sidebar-link {
+
+        justify-content: center;
+
+        padding: 0;
+
+        gap: 0;
+
+    }
+
+
+    .sidebar-link span {
+
+        display: none;
+
+    }
+
+}

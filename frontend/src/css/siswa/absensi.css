@@ -1,0 +1,2200 @@
+/* =========================================================
+   ABSENSI PAGE
+========================================================= */
+
+.absensi-page {
+    width: 100%;
+    min-height: 100%;
+    padding: 30px;
+    box-sizing: border-box;
+    background: #f8fafc;
+    color: #0f172a;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.absensi-loading {
+    min-height: 400px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   SPINNER
+========================================================= */
+
+.spin {
+    animation: absensiSpin 0.9s linear infinite;
+}
+
+@keyframes absensiSpin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================================
+   ALERT
+========================================================= */
+
+.absensi-alerts {
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.alert {
+    width: 100%;
+    min-height: 52px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 13px 16px;
+    margin-bottom: 10px;
+
+    border-radius: 12px;
+    box-sizing: border-box;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.alert span {
+    flex: 1;
+    line-height: 1.5;
+}
+
+.alert button {
+    width: 28px;
+    height: 28px;
+
+    border: none;
+    background: transparent;
+
+    font-size: 22px;
+    line-height: 1;
+
+    cursor: pointer;
+}
+
+.alert.success {
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    color: #047857;
+}
+
+.alert.success button {
+    color: #047857;
+}
+
+.alert.error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #dc2626;
+}
+
+.alert.error button {
+    color: #dc2626;
+}
+
+
+/* =========================================================
+   GENERAL HEADER
+========================================================= */
+
+.absensi-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+
+    margin-bottom: 24px;
+}
+
+.page-eyebrow,
+.section-eyebrow {
+    display: block;
+
+    color: #2563eb;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.absensi-header h1 {
+    margin: 5px 0 8px;
+
+    font-size: 30px;
+    line-height: 1.2;
+    font-weight: 800;
+
+    color: #0f172a;
+}
+
+.absensi-header p {
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   DATE
+========================================================= */
+
+.absensi-date {
+    min-width: 190px;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 14px 16px;
+
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+
+    box-shadow:
+        0 4px 12px rgba(15, 23, 42, 0.04);
+}
+
+.absensi-date > svg {
+    color: #2563eb;
+    font-size: 18px;
+}
+
+.absensi-date div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.absensi-date strong {
+    color: #0f172a;
+    font-size: 16px;
+}
+
+.absensi-date span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   SUBPAGE HEADER
+   BACK BUTTON SEKARANG DI BARIS SENDIRI
+========================================================= */
+
+.subpage-header {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.subpage-back-row {
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 40px;
+
+    padding: 0 15px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    background: #ffffff;
+    color: #475569;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.back-button:hover {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+    color: #1e293b;
+
+    transform: translateX(-2px);
+}
+
+.back-button svg {
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   SUBPAGE TITLE
+========================================================= */
+
+.subpage-title {
+    width: 100%;
+}
+
+.subpage-title h1 {
+    margin: 6px 0 9px;
+
+    font-size: 30px;
+    line-height: 1.2;
+
+    color: #0f172a;
+    font-weight: 800;
+}
+
+.subpage-title p {
+    max-width: 720px;
+
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   TODAY STATUS
+========================================================= */
+
+.today-status-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 30px;
+
+    padding: 24px;
+
+    margin-bottom: 22px;
+
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+
+    box-shadow:
+        0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.today-status-main {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    min-width: 0;
+}
+
+.today-status-icon {
+    width: 52px;
+    height: 52px;
+
+    flex: 0 0 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    font-size: 21px;
+}
+
+.today-status-icon.waiting {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.today-status-icon.active {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.today-status-icon.done {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.today-status-main > div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.today-status-main span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.today-status-main strong {
+    color: #0f172a;
+    font-size: 17px;
+}
+
+.today-status-main small {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.today-status-times {
+    display: flex;
+    gap: 35px;
+}
+
+.today-status-times > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.today-status-times span {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.today-status-times strong {
+    color: #0f172a;
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+.section-title {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 20px;
+}
+
+.section-title h2 {
+    margin: 5px 0 5px;
+
+    color: #0f172a;
+
+    font-size: 19px;
+    line-height: 1.3;
+    font-weight: 800;
+}
+
+.section-title p {
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   SCHEDULE
+========================================================= */
+
+.schedule-card,
+.choice-card,
+.timeline-card,
+.camera-card,
+.map-card,
+.action-card,
+.izin-card,
+.izin-info-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+
+    box-shadow:
+        0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+.schedule-card {
+    padding: 24px;
+    margin-bottom: 22px;
+}
+
+.day-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 8px 12px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.day-badge.active {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.day-badge.holiday {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 14px;
+}
+
+.schedule-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 16px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+
+    background: #f8fafc;
+}
+
+.schedule-icon {
+    width: 40px;
+    height: 40px;
+
+    flex: 0 0 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    font-size: 15px;
+}
+
+.schedule-icon.masuk {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.schedule-icon.warning {
+    background: #fffbeb;
+    color: #d97706;
+}
+
+.schedule-icon.pulang {
+    background: #f0fdf4;
+    color: #16a34a;
+}
+
+.schedule-item > div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.schedule-item span {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.schedule-item strong {
+    color: #0f172a;
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   NOTICE
+========================================================= */
+
+.attendance-notice {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 15px 17px;
+
+    margin-bottom: 22px;
+
+    border-radius: 13px;
+    border: 1px solid;
+}
+
+.notice-icon {
+    width: 40px;
+    height: 40px;
+
+    flex: 0 0 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+}
+
+.attendance-notice > div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.attendance-notice strong {
+    font-size: 13px;
+}
+
+.attendance-notice span {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.attendance-notice.pending {
+    background: #fffbeb;
+    border-color: #fde68a;
+    color: #92400e;
+}
+
+.attendance-notice.pending .notice-icon {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.attendance-notice.approved {
+    background: #ecfdf5;
+    border-color: #a7f3d0;
+    color: #047857;
+}
+
+.attendance-notice.approved .notice-icon {
+    background: #d1fae5;
+    color: #059669;
+}
+
+.attendance-notice.rejected {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #b91c1c;
+}
+
+.attendance-notice.rejected .notice-icon {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.attendance-notice.holiday {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+    color: #475569;
+}
+
+.attendance-notice.holiday .notice-icon {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+
+/* =========================================================
+   CHOICE CARD
+========================================================= */
+
+.choice-card {
+    padding: 24px;
+    margin-bottom: 22px;
+}
+
+.attendance-choice {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+}
+
+.choice-button {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    width: 100%;
+    min-height: 82px;
+
+    padding: 15px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+
+    background: #ffffff;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.choice-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(15, 23, 42, 0.07);
+}
+
+.choice-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.choice-button-icon {
+    width: 42px;
+    height: 42px;
+
+    flex: 0 0 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+}
+
+.choice-button > div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.choice-button strong {
+    color: #0f172a;
+    font-size: 14px;
+}
+
+.choice-button span {
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.choice-button.masuk {
+    border-color: #bfdbfe;
+}
+
+.choice-button.masuk .choice-button-icon {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.choice-button.pulang {
+    border-color: #bbf7d0;
+}
+
+.choice-button.pulang .choice-button-icon {
+    background: #f0fdf4;
+    color: #16a34a;
+}
+
+.choice-button.izin {
+    border-color: #ddd6fe;
+}
+
+.choice-button.izin .choice-button-icon {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.choice-button.sakit {
+    border-color: #fecdd3;
+}
+
+.choice-button.sakit .choice-button-icon {
+    background: #fff1f2;
+    color: #e11d48;
+}
+
+
+/* =========================================================
+   REQUIREMENT
+========================================================= */
+
+.attendance-requirement {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 18px;
+    padding-top: 18px;
+
+    border-top: 1px solid #e2e8f0;
+}
+
+.requirement {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.requirement svg {
+    font-size: 13px;
+}
+
+.requirement.done {
+    color: #059669;
+}
+
+.requirement.pending {
+    color: #d97706;
+}
+
+
+/* =========================================================
+   TIMELINE
+========================================================= */
+
+.timeline-card {
+    padding: 24px;
+}
+
+.timeline {
+    margin-top: 8px;
+}
+
+.timeline-item {
+    display: flex;
+    min-height: 58px;
+}
+
+.timeline-line {
+    width: 30px;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+}
+
+.timeline-line::after {
+    content: "";
+
+    position: absolute;
+
+    top: 24px;
+    bottom: -2px;
+
+    width: 1px;
+
+    background: #e2e8f0;
+}
+
+.timeline-item:last-child
+.timeline-line::after {
+    display: none;
+}
+
+.timeline-dot {
+    position: relative;
+    z-index: 2;
+
+    width: 22px;
+    height: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #ecfdf5;
+    color: #059669;
+
+    font-size: 11px;
+}
+
+.timeline-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+
+    padding-left: 12px;
+    padding-bottom: 18px;
+}
+
+.timeline-content strong {
+    color: #0f172a;
+    font-size: 13px;
+}
+
+.timeline-content span {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.timeline-empty {
+    min-height: 120px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    color: #94a3b8;
+
+    font-size: 12px;
+    text-align: center;
+}
+
+.timeline-empty svg {
+    font-size: 22px;
+}
+
+
+/* =========================================================
+   CAMERA + MAP GRID
+========================================================= */
+
+.absensi-main-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    gap: 22px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   CAMERA CARD
+========================================================= */
+
+.camera-card,
+.map-card {
+    min-width: 0;
+    padding: 24px;
+}
+
+.camera-card .section-title,
+.map-card .section-title {
+    margin-bottom: 24px;
+}
+
+
+/* =========================================================
+   CAMERA CONTENT
+   JARAK ANTARA DESCRIPTION DAN CAMERA
+========================================================= */
+
+.camera-content {
+    width: 100%;
+
+    margin-top: 8px;
+}
+
+
+/* =========================================================
+   CAMERA CONTAINER
+========================================================= */
+
+.camera-container {
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    border-radius: 14px;
+
+    background: #0f172a;
+
+    aspect-ratio: 16 / 10;
+
+    box-shadow:
+        inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.camera-container video {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transform: scaleX(-1);
+
+    background: #020617;
+}
+
+
+/* =========================================================
+   CAMERA OVERLAY
+========================================================= */
+
+.camera-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+}
+
+.face-guide {
+    position: absolute;
+
+    left: 50%;
+    top: 45%;
+
+    width: 38%;
+    max-width: 220px;
+    aspect-ratio: 0.78;
+
+    transform: translate(-50%, -50%);
+
+    border: 2px solid rgba(255, 255, 255, 0.75);
+
+    border-radius: 48%;
+
+    box-shadow:
+        0 0 0 9999px rgba(15, 23, 42, 0.15);
+}
+
+.face-guide span {
+    position: absolute;
+
+    left: 50%;
+    bottom: -28px;
+
+    transform: translateX(-50%);
+
+    width: 100px;
+    height: 3px;
+
+    border-radius: 99px;
+
+    background: rgba(255, 255, 255, 0.8);
+}
+
+
+/* =========================================================
+   CAMERA CONTROLS
+========================================================= */
+
+.camera-controls {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    display: flex;
+    justify-content: center;
+
+    padding: 18px;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(15, 23, 42, 0.85),
+            transparent
+        );
+}
+
+.capture-button {
+    min-height: 46px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 0 22px;
+
+    border: none;
+    border-radius: 999px;
+
+    background: #ffffff;
+    color: #0f172a;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 20px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.capture-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 9px 24px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =========================================================
+   CAMERA PLACEHOLDER
+========================================================= */
+
+.camera-placeholder {
+    width: 100%;
+    min-height: 360px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 35px 20px;
+
+    box-sizing: border-box;
+
+    border: 1px dashed #cbd5e1;
+    border-radius: 14px;
+
+    background: #f8fafc;
+
+    text-align: center;
+}
+
+.camera-placeholder-icon {
+    width: 66px;
+    height: 66px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 16px;
+
+    border-radius: 17px;
+
+    background: #eff6ff;
+    color: #2563eb;
+
+    font-size: 25px;
+}
+
+.camera-placeholder strong {
+    color: #0f172a;
+    font-size: 15px;
+}
+
+.camera-placeholder span {
+    max-width: 300px;
+
+    margin-top: 6px;
+
+    color: #64748b;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   START CAMERA BUTTON
+========================================================= */
+
+.start-camera-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 42px;
+
+    margin-top: 20px;
+
+    padding: 0 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #2563eb;
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.start-camera-button:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   PHOTO RESULT
+========================================================= */
+
+.photo-result {
+    width: 100%;
+}
+
+.photo-preview-wrapper {
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    border-radius: 14px;
+
+    background: #0f172a;
+
+    aspect-ratio: 16 / 10;
+}
+
+.photo-preview-wrapper img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.photo-preview-badge {
+    position: absolute;
+
+    left: 14px;
+    bottom: 14px;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 8px 11px;
+
+    border-radius: 999px;
+
+    background: rgba(15, 23, 42, 0.82);
+    color: #ffffff;
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.photo-preview-badge svg {
+    color: #34d399;
+}
+
+.photo-result-actions {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 14px;
+}
+
+.photo-result-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 40px;
+
+    padding: 0 16px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    background: #ffffff;
+    color: #475569;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.photo-result-actions button:hover {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+}
+
+
+/* =========================================================
+   PHOTO INFO
+========================================================= */
+
+.photo-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 14px;
+    padding: 11px 13px;
+
+    border-radius: 10px;
+
+    background: #ecfdf5;
+    color: #047857;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.photo-info svg {
+    color: #059669;
+}
+
+
+/* =========================================================
+   MAP
+========================================================= */
+
+.map-wrapper {
+    width: 100%;
+    height: 360px;
+
+    overflow: hidden;
+
+    border-radius: 14px;
+
+    background: #f1f5f9;
+}
+
+.attendance-map {
+    width: 100%;
+    height: 100%;
+}
+
+
+/* =========================================================
+   MAP EMPTY
+========================================================= */
+
+.map-empty {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+}
+
+.map-empty > svg {
+    margin-bottom: 13px;
+
+    color: #2563eb;
+    font-size: 30px;
+}
+
+.map-empty strong {
+    color: #0f172a;
+    font-size: 14px;
+}
+
+.map-empty span {
+    max-width: 270px;
+
+    margin-top: 6px;
+
+    color: #64748b;
+
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.map-empty button {
+    min-height: 39px;
+
+    margin-top: 16px;
+
+    padding: 0 15px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: #2563eb;
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   REFRESH LOCATION
+========================================================= */
+
+.refresh-location {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 38px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    background: #ffffff;
+    color: #2563eb;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.refresh-location:hover:not(:disabled) {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+}
+
+.refresh-location:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   SCHOOL RADIUS
+========================================================= */
+
+.school-radius-info {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    margin-top: 14px;
+    padding: 12px 13px;
+
+    border-radius: 11px;
+
+    background: #eff6ff;
+}
+
+.school-radius-icon {
+    width: 34px;
+    height: 34px;
+
+    flex: 0 0 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.school-radius-info > div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.school-radius-info span {
+    color: #64748b;
+    font-size: 10px;
+}
+
+.school-radius-info strong {
+    color: #1e40af;
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   LOCATION DETAIL
+========================================================= */
+
+.location-detail {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 10px;
+
+    margin-top: 12px;
+}
+
+.location-detail > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    padding: 11px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    background: #f8fafc;
+}
+
+.location-detail span {
+    color: #64748b;
+    font-size: 10px;
+}
+
+.location-detail strong {
+    color: #0f172a;
+    font-size: 11px;
+
+    word-break: break-word;
+}
+
+
+/* =========================================================
+   ACTION CARD
+========================================================= */
+
+.action-card {
+    margin-top: 22px;
+    padding: 24px;
+}
+
+.verification-status {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 18px;
+}
+
+.verification-item {
+    flex: 1;
+
+    min-height: 45px;
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 0 13px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    background: #f8fafc;
+
+    color: #94a3b8;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.verification-item.done {
+    border-color: #a7f3d0;
+
+    background: #ecfdf5;
+
+    color: #047857;
+}
+
+
+/* =========================================================
+   CONFIRM BUTTON
+========================================================= */
+
+.confirm-attendance-button {
+    width: 100%;
+    min-height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    border: none;
+    border-radius: 11px;
+
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.confirm-attendance-button.masuk {
+    background: #2563eb;
+}
+
+.confirm-attendance-button.masuk:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+.confirm-attendance-button.pulang {
+    background: #16a34a;
+}
+
+.confirm-attendance-button.pulang:hover:not(:disabled) {
+    background: #15803d;
+}
+
+.confirm-attendance-button:hover:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+.confirm-attendance-button:disabled {
+    background: #cbd5e1;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   IZIN LAYOUT
+========================================================= */
+
+.izin-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.5fr)
+        minmax(280px, 0.7fr);
+
+    gap: 22px;
+
+    align-items: start;
+}
+
+.izin-card {
+    padding: 24px;
+}
+
+.izin-info-card {
+    padding: 24px;
+}
+
+
+/* =========================================================
+   REQUEST WARNING
+========================================================= */
+
+.request-warning {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+
+    padding: 13px 14px;
+
+    margin-bottom: 22px;
+
+    border: 1px solid #fde68a;
+    border-radius: 11px;
+
+    background: #fffbeb;
+    color: #92400e;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.request-warning svg {
+    margin-top: 2px;
+    flex: 0 0 auto;
+}
+
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.form-group {
+    position: relative;
+
+    margin-bottom: 20px;
+}
+
+.form-group > label:first-child {
+    display: block;
+
+    margin-bottom: 9px;
+
+    color: #334155;
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.form-group > label:first-child span {
+    margin-left: 3px;
+    color: #dc2626;
+}
+
+
+/* =========================================================
+   IZIN TYPE
+========================================================= */
+
+.izin-type {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 10px;
+}
+
+.izin-type button {
+    min-height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    background: #ffffff;
+    color: #64748b;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.izin-type button:hover {
+    background: #f8fafc;
+}
+
+.izin-type button.active {
+    background: #eff6ff;
+    border-color: #93c5fd;
+    color: #2563eb;
+}
+
+
+/* =========================================================
+   FILE UPLOAD
+========================================================= */
+
+.file-upload {
+    min-height: 72px;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 13px;
+
+    box-sizing: border-box;
+
+    border: 1px dashed #cbd5e1;
+    border-radius: 11px;
+
+    background: #f8fafc;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.file-upload:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+}
+
+.file-upload.has-file {
+    background: #ecfdf5;
+    border-color: #86efac;
+}
+
+.file-upload > svg {
+    flex: 0 0 auto;
+
+    color: #64748b;
+    font-size: 20px;
+}
+
+.file-upload.has-file > svg {
+    color: #059669;
+}
+
+.file-upload > div {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.file-upload strong {
+    overflow: hidden;
+
+    color: #334155;
+
+    font-size: 12px;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.file-upload span {
+    color: #94a3b8;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.file-upload input {
+    display: none;
+}
+
+.form-group > small {
+    display: block;
+
+    margin-top: 6px;
+
+    color: #94a3b8;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   TEXTAREA
+========================================================= */
+
+.form-group textarea {
+    width: 100%;
+    min-height: 130px;
+
+    padding: 12px 13px;
+
+    box-sizing: border-box;
+
+    resize: vertical;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #ffffff;
+    color: #0f172a;
+
+    font-family: inherit;
+    font-size: 12px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.form-group textarea:focus {
+    border-color: #93c5fd;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.textarea-counter {
+    text-align: right;
+}
+
+
+/* =========================================================
+   SUBMIT IZIN
+========================================================= */
+
+.submit-izin-button {
+    width: 100%;
+    min-height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    margin-top: 8px;
+
+    border: none;
+    border-radius: 10px;
+
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.submit-izin-button.izin {
+    background: #7c3aed;
+}
+
+.submit-izin-button.sakit {
+    background: #e11d48;
+}
+
+.submit-izin-button:hover:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+.submit-izin-button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   IZIN INFO
+========================================================= */
+
+.izin-info-icon {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 15px;
+
+    border-radius: 12px;
+
+    background: #eff6ff;
+    color: #2563eb;
+
+    font-size: 18px;
+}
+
+.izin-info-card h3 {
+    margin: 0 0 20px;
+
+    color: #0f172a;
+
+    font-size: 16px;
+}
+
+.info-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+
+    margin-bottom: 18px;
+}
+
+.info-step:last-child {
+    margin-bottom: 0;
+}
+
+.info-step > span {
+    width: 25px;
+    height: 25px;
+
+    flex: 0 0 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #eff6ff;
+    color: #2563eb;
+
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.info-step div {
+    min-width: 0;
+}
+
+.info-step strong {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #334155;
+
+    font-size: 12px;
+}
+
+.info-step p {
+    margin: 0;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .absensi-page {
+        padding: 24px;
+    }
+
+
+    .absensi-main-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .izin-layout {
+        grid-template-columns: 1fr;
+    }
+
+
+    .izin-info-card {
+        order: 2;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE - SMALL TABLET
+========================================================= */
+
+@media (max-width: 760px) {
+
+    .absensi-page {
+        padding: 18px;
+    }
+
+
+    .absensi-header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+
+    .absensi-date {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+
+    .today-status-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+
+    .today-status-times {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 12px;
+
+        padding-top: 15px;
+
+        border-top: 1px solid #e2e8f0;
+    }
+
+
+    .schedule-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .attendance-choice {
+        grid-template-columns: 1fr;
+    }
+
+
+    .attendance-requirement {
+        flex-wrap: wrap;
+    }
+
+
+    .location-detail {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 520px) {
+
+    .absensi-page {
+        padding: 14px;
+    }
+
+
+    .absensi-header h1,
+    .subpage-title h1 {
+        font-size: 24px;
+    }
+
+
+    .today-status-card,
+    .schedule-card,
+    .choice-card,
+    .timeline-card,
+    .camera-card,
+    .map-card,
+    .action-card,
+    .izin-card,
+    .izin-info-card {
+        padding: 17px;
+    }
+
+
+    .subpage-back-row {
+        margin-bottom: 18px;
+    }
+
+
+    .back-button {
+        min-height: 38px;
+        padding: 0 13px;
+    }
+
+
+    .subpage-header {
+        margin-bottom: 24px;
+    }
+
+
+    /*
+       Kamera dibuat lebih tinggi di mobile
+       supaya preview tidak terlalu kecil.
+    */
+
+    .camera-container,
+    .photo-preview-wrapper {
+        aspect-ratio: 4 / 3;
+    }
+
+
+    .camera-placeholder {
+        min-height: 300px;
+    }
+
+
+    .face-guide {
+        width: 45%;
+    }
+
+
+    .verification-status {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+
+    .verification-item {
+        flex: none;
+    }
+
+
+    .section-title {
+        gap: 10px;
+    }
+
+
+    .section-title h2 {
+        font-size: 17px;
+    }
+
+
+    .map-wrapper {
+        height: 300px;
+    }
+
+
+    .izin-type {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,1649 @@
+/* =========================================================
+   DASHBOARD SISWA
+   Desktop friendly - typography diperbesar
+========================================================= */
+
+.siswa-dashboard-page {
+    width: 100%;
+    min-height: calc(100vh - 64px);
+
+    padding: 28px 30px 40px;
+
+    box-sizing: border-box;
+
+    background: #f5f7fb;
+
+    color: #1e293b;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.siswa-dashboard-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 24px;
+
+    margin-bottom: 22px;
+}
+
+
+.dashboard-header-text {
+    min-width: 0;
+}
+
+
+.siswa-dashboard-header h1 {
+    margin: 0;
+
+    font-size: 32px;
+
+    line-height: 1.25;
+
+    font-weight: 700;
+
+    letter-spacing: -0.5px;
+
+    color: #111827;
+}
+
+
+.siswa-dashboard-header p {
+    margin: 8px 0 0;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    font-weight: 400;
+
+    color: #64748b;
+}
+
+
+.dashboard-date {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 12px 16px;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe2ea;
+
+    border-radius: 10px;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    white-space: nowrap;
+}
+
+
+.dashboard-date svg {
+    color: #2563eb;
+
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   STUDENT PROFILE
+========================================================= */
+
+.student-profile-card {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    padding: 22px 24px;
+
+    margin-bottom: 18px;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe2ea;
+
+    border-radius: 13px;
+
+    box-sizing: border-box;
+}
+
+
+.student-profile-left {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    min-width: 230px;
+
+    flex: 0 0 auto;
+}
+
+
+.student-avatar {
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-size: 24px;
+}
+
+
+.student-main-info {
+    min-width: 0;
+}
+
+
+.student-main-info strong {
+    display: block;
+
+    font-size: 18px;
+
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    color: #1e293b;
+}
+
+
+.student-main-info span {
+    display: block;
+
+    margin-top: 5px;
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    color: #64748b;
+}
+
+
+.student-meta {
+    display: grid;
+
+    grid-template-columns:
+        minmax(140px, 1fr)
+        minmax(210px, 1.5fr)
+        minmax(160px, 1fr);
+
+    gap: 35px;
+
+    width: min(68%, 760px);
+
+    min-width: 0;
+}
+
+
+.student-meta div {
+    min-width: 0;
+}
+
+
+.student-meta span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    font-size: 13px;
+
+    line-height: 1.3;
+
+    font-weight: 400;
+
+    color: #94a3b8;
+}
+
+
+.student-meta strong {
+    display: block;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+    font-size: 15px;
+
+    line-height: 1.4;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+/* =========================================================
+   STATUS GRID
+========================================================= */
+
+.dashboard-status-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 16px;
+
+    margin-bottom: 18px;
+}
+
+
+.status-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    min-width: 0;
+
+    min-height: 92px;
+
+    padding: 18px 19px;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe2ea;
+
+    border-radius: 12px;
+
+    box-sizing: border-box;
+
+    transition:
+        box-shadow 0.15s ease,
+        transform 0.15s ease;
+}
+
+
+.status-card:hover {
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+
+    transform: translateY(-1px);
+}
+
+
+.status-icon {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    font-size: 19px;
+}
+
+
+.status-icon.blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+
+.status-icon.green {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+
+.status-icon.orange {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+
+.status-icon.purple {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+
+.status-content {
+    min-width: 0;
+}
+
+
+.status-card span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    font-size: 13px;
+
+    line-height: 1.3;
+
+    font-weight: 400;
+
+    color: #94a3b8;
+}
+
+
+.status-card strong {
+    display: block;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+    font-size: 17px;
+
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    color: #334155;
+}
+
+
+.status-card small {
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 13px;
+
+    line-height: 1.3;
+
+    font-weight: 400;
+
+    color: #94a3b8;
+}
+
+
+.status-success {
+    color: #16a34a !important;
+}
+
+
+.status-warning {
+    color: #ea580c !important;
+}
+
+
+/* =========================================================
+   MAIN GRID
+========================================================= */
+
+.dashboard-main-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.25fr)
+        minmax(360px, 0.9fr);
+
+    gap: 18px;
+
+    margin-bottom: 18px;
+
+    align-items: stretch;
+}
+
+
+/* =========================================================
+   GENERAL CARD
+========================================================= */
+
+.dashboard-card {
+    min-width: 0;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe2ea;
+
+    border-radius: 13px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.dashboard-card-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 18px;
+
+    min-height: 72px;
+
+    padding: 16px 20px;
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+.dashboard-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 0;
+}
+
+
+.title-icon {
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+}
+
+
+.title-icon.blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+
+.title-icon.green {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+
+.title-icon.purple {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+
+.title-icon.orange {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+
+.dashboard-title h2 {
+    margin: 0;
+
+    font-size: 19px;
+
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    color: #1e293b;
+}
+
+
+.dashboard-title p {
+    margin: 4px 0 0;
+
+    font-size: 13px;
+
+    line-height: 1.4;
+
+    font-weight: 400;
+
+    color: #94a3b8;
+}
+
+
+/* =========================================================
+   CALENDAR
+========================================================= */
+
+.calendar-wrapper {
+    overflow: hidden;
+}
+
+
+.calendar-wrapper > .weekly-calendar {
+    border: none;
+
+    border-radius: 0;
+
+    width: 100%;
+
+    height: auto;
+
+    min-height: 275px;
+
+    max-height: none;
+
+    padding: 18px 20px 20px;
+
+    box-sizing: border-box;
+}
+
+
+.calendar-wrapper .weekly-calendar {
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   ATTENDANCE TODAY
+========================================================= */
+
+.attendance-today-card {
+    display: flex;
+
+    flex-direction: column;
+
+    min-height: 100%;
+}
+
+
+.attendance-status {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 22px 20px;
+
+    border-bottom: 1px solid #eef2f7;
+}
+
+
+.attendance-status-icon {
+    width: 52px;
+    height: 52px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    font-size: 22px;
+}
+
+
+.attendance-status-icon.hadir {
+    background: #ecfdf5;
+
+    color: #16a34a;
+}
+
+
+.attendance-status-icon.belum {
+    background: #fff7ed;
+
+    color: #ea580c;
+}
+
+
+.attendance-status-icon.pending {
+    background: #eff6ff;
+
+    color: #2563eb;
+}
+
+
+.attendance-status-icon.izin {
+    background: #f5f3ff;
+
+    color: #7c3aed;
+}
+
+
+.attendance-status > div:last-child {
+    min-width: 0;
+}
+
+
+.attendance-status > div:last-child span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    font-size: 13px;
+
+    line-height: 1.3;
+
+    font-weight: 400;
+
+    color: #94a3b8;
+}
+
+
+.attendance-status > div:last-child strong {
+    display: block;
+
+    font-size: 18px;
+
+    line-height: 1.3;
+
+    font-weight: 700;
+
+    color: #334155;
+}
+
+
+/* =========================================================
+   ATTENDANCE DETAIL
+========================================================= */
+
+.attendance-detail-list {
+    padding: 8px 20px 12px;
+}
+
+
+.attendance-detail-list > div {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid #f1f5f9;
+}
+
+
+.attendance-detail-list > div:last-child {
+    border-bottom: none;
+}
+
+
+.attendance-detail-list span {
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    font-size: 14px;
+
+    line-height: 1.4;
+
+    font-weight: 400;
+
+    color: #64748b;
+}
+
+
+.attendance-detail-list span svg {
+    font-size: 13px;
+
+    color: #94a3b8;
+}
+
+
+.attendance-detail-list strong {
+    font-size: 15px;
+
+    line-height: 1.4;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+/* =========================================================
+   LINK BUTTON
+========================================================= */
+
+.dashboard-link {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin-left: auto;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    color: #2563eb;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition:
+        color 0.15s ease,
+        gap 0.15s ease;
+}
+
+
+.dashboard-link:hover {
+    color: #1d4ed8;
+
+    gap: 9px;
+}
+
+
+.attendance-today-card .dashboard-link {
+    margin: auto 20px 18px;
+}
+
+
+/* =========================================================
+   CLASS INFORMATION
+========================================================= */
+
+.class-information-card {
+    margin-bottom: 18px;
+}
+
+
+.class-info-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 14px;
+
+    padding: 18px 20px 20px;
+}
+
+
+.class-info-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 0;
+
+    min-height: 72px;
+
+    padding: 13px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    box-sizing: border-box;
+}
+
+
+.class-info-icon {
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    font-size: 16px;
+}
+
+
+.class-info-icon.blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+
+.class-info-icon.green {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+
+.class-info-icon.purple {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+
+.class-info-item > div:last-child {
+    min-width: 0;
+}
+
+
+.class-info-item span {
+    display: block;
+
+    font-size: 12px;
+
+    line-height: 1.3;
+
+    font-weight: 400;
+
+    color: #94a3b8;
+
+    margin-bottom: 4px;
+}
+
+
+.class-info-item strong {
+    display: block;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+    font-size: 15px;
+
+    line-height: 1.35;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+/* =========================================================
+   HISTORY
+========================================================= */
+
+.history-card {
+    margin-bottom: 18px;
+}
+
+
+.history-list {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+
+    padding: 18px 20px 20px;
+}
+
+
+.history-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-width: 0;
+
+    min-height: 64px;
+
+    padding: 11px 13px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    box-sizing: border-box;
+}
+
+
+.history-icon {
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #ecfdf5;
+
+    color: #16a34a;
+
+    font-size: 15px;
+}
+
+
+.history-content {
+    min-width: 0;
+}
+
+
+.history-content strong {
+    display: block;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+    font-size: 14px;
+
+    line-height: 1.35;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+.history-content span {
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 12px;
+
+    line-height: 1.3;
+
+    font-weight: 400;
+
+    color: #94a3b8;
+}
+
+
+.history-empty {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    min-height: 110px;
+
+    padding: 20px;
+
+    color: #94a3b8;
+
+    font-size: 14px;
+
+    font-weight: 400;
+}
+
+
+.history-empty svg {
+    color: #cbd5e1;
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   AKSES CEPAT
+========================================================= */
+
+.shortcut-card-container {
+    margin-bottom: 25px;
+}
+
+
+.shortcut-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 14px;
+
+    padding: 18px 20px 20px;
+}
+
+
+.shortcut-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    min-width: 0;
+
+    min-height: 74px;
+
+    padding: 13px 14px;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    font-family: inherit;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color 0.15s ease,
+        background 0.15s ease,
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+
+.shortcut-item:hover {
+    background: #f8fafc;
+
+    border-color: #bfdbfe;
+
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+
+    transform: translateY(-2px);
+}
+
+
+.shortcut-item:active {
+    transform: translateY(0);
+}
+
+
+.shortcut-icon {
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+}
+
+
+.shortcut-icon.blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+
+.shortcut-icon.green {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+
+.shortcut-icon.purple {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+
+.shortcut-icon.orange {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+
+.shortcut-content {
+    min-width: 0;
+
+    flex: 1;
+}
+
+
+.shortcut-content strong {
+    display: block;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+    font-size: 15px;
+
+    line-height: 1.35;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+.shortcut-content span {
+    display: block;
+
+    margin-top: 4px;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+    font-size: 12px;
+
+    line-height: 1.3;
+
+    font-weight: 400;
+
+    color: #94a3b8;
+}
+
+
+.shortcut-arrow {
+    flex-shrink: 0;
+
+    color: #94a3b8;
+
+    font-size: 12px;
+
+    transition:
+        transform 0.15s ease,
+        color 0.15s ease;
+}
+
+
+.shortcut-item:hover .shortcut-arrow {
+    color: #2563eb;
+
+    transform: translateX(3px);
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.dashboard-loading {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    min-height: 450px;
+
+    color: #64748b;
+
+    font-size: 15px;
+
+    font-weight: 400;
+}
+
+
+.dashboard-spin {
+    animation:
+        dashboard-spin 1s linear infinite;
+
+    font-size: 20px;
+}
+
+
+@keyframes dashboard-spin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.dashboard-error {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    min-height: 350px;
+
+    color: #ef4444;
+
+    font-size: 15px;
+
+    font-weight: 400;
+}
+
+
+.dashboard-error > svg {
+    font-size: 30px;
+}
+
+
+.dashboard-error strong {
+    display: block;
+
+    color: #334155;
+
+    font-size: 18px;
+
+    font-weight: 700;
+}
+
+
+.dashboard-error p {
+    margin: 6px 0 15px;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    font-weight: 400;
+}
+
+
+.dashboard-error button {
+    padding: 9px 15px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #2563eb;
+
+    color: #ffffff;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+.dashboard-error button:hover {
+    background: #1d4ed8;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+========================================================= */
+
+@media (min-width: 1500px) {
+
+    .siswa-dashboard-page {
+        padding: 30px 34px 45px;
+    }
+
+
+    .siswa-dashboard-header h1 {
+        font-size: 34px;
+    }
+
+
+    .siswa-dashboard-header p {
+        font-size: 16px;
+    }
+
+
+    .student-profile-card {
+        padding: 24px 26px;
+    }
+
+
+    .status-card {
+        min-height: 96px;
+
+        padding: 19px 20px;
+    }
+
+
+    .status-icon {
+        width: 50px;
+        height: 50px;
+
+        font-size: 20px;
+    }
+
+
+    .dashboard-title h2 {
+        font-size: 20px;
+    }
+
+}
+
+
+/* =========================================================
+   <= 1200px
+========================================================= */
+
+@media (max-width: 1200px) {
+
+    .student-profile-card {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .student-profile-left {
+        width: 100%;
+    }
+
+
+    .student-meta {
+        width: 100%;
+    }
+
+
+    .dashboard-main-grid {
+        grid-template-columns:
+            minmax(0, 1.15fr)
+            minmax(330px, 0.85fr);
+    }
+
+
+    .shortcut-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================================
+   <= 1000px
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .dashboard-status-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .dashboard-main-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .attendance-today-card {
+        min-height: auto;
+    }
+
+}
+
+
+/* =========================================================
+   <= 750px
+========================================================= */
+
+@media (max-width: 750px) {
+
+    .siswa-dashboard-page {
+        padding: 20px 16px 30px;
+    }
+
+
+    .siswa-dashboard-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+
+    .siswa-dashboard-header h1 {
+        font-size: 27px;
+    }
+
+
+    .siswa-dashboard-header p {
+        font-size: 15px;
+    }
+
+
+    .dashboard-date {
+        width: fit-content;
+
+        font-size: 14px;
+    }
+
+
+    .student-profile-card {
+        padding: 18px;
+    }
+
+
+    .student-meta {
+        grid-template-columns: 1fr;
+
+        gap: 16px;
+    }
+
+
+    .dashboard-status-grid {
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+    }
+
+
+    .status-card {
+        min-height: 86px;
+    }
+
+
+    .status-card strong {
+        font-size: 16px;
+    }
+
+
+    .class-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .history-list {
+        grid-template-columns: 1fr;
+    }
+
+
+    .shortcut-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================================
+   <= 500px
+========================================================= */
+
+@media (max-width: 500px) {
+
+    .siswa-dashboard-page {
+        padding: 16px 12px 25px;
+    }
+
+
+    .siswa-dashboard-header h1 {
+        font-size: 25px;
+    }
+
+
+    .siswa-dashboard-header p {
+        font-size: 14px;
+    }
+
+
+    .student-profile-left {
+        gap: 12px;
+    }
+
+
+    .student-avatar {
+        width: 50px;
+        height: 50px;
+
+        font-size: 21px;
+    }
+
+
+    .student-main-info strong {
+        font-size: 17px;
+    }
+
+
+    .student-main-info span {
+        font-size: 13px;
+    }
+
+
+    .dashboard-card-header {
+        padding: 14px 15px;
+    }
+
+
+    .dashboard-title h2 {
+        font-size: 17px;
+    }
+
+
+    .dashboard-title p {
+        font-size: 12px;
+    }
+
+
+    .calendar-wrapper > .weekly-calendar {
+        padding: 14px 12px 16px;
+    }
+
+
+    .attendance-status {
+        padding: 18px 15px;
+    }
+
+
+    .attendance-status > div:last-child strong {
+        font-size: 17px;
+    }
+
+
+    .attendance-detail-list {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+
+    .attendance-detail-list span {
+        font-size: 13px;
+    }
+
+
+    .attendance-detail-list strong {
+        font-size: 14px;
+    }
+
+
+    .attendance-today-card .dashboard-link {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+
+    .class-info-grid,
+    .history-list,
+    .shortcut-grid {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+
+    .shortcut-content strong {
+        font-size: 14px;
+    }
+
+
+    .shortcut-content span {
+        font-size: 11px;
+    }
+
+}

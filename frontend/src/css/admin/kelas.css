@@ -1,0 +1,417 @@
+.kelas-page {
+    width: 100%;
+}
+
+.kelas-header {
+    margin-bottom: 24px;
+}
+
+.kelas-header h1 {
+    margin: 0 0 5px;
+    font-size: 24px;
+}
+
+.kelas-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+.btn-add {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* TABLE */
+
+.kelas-table {
+    background: white;
+
+    border: 1px solid #dbe1ea;
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.kelas-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.kelas-table th {
+    text-align: left;
+
+    padding: 13px 14px;
+
+    font-size: 12px;
+
+    color: #64748b;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.kelas-table td {
+    padding: 13px 14px;
+
+    font-size: 13px;
+
+    border-bottom: 1px solid #eef2f7;
+}
+
+
+/* STATUS */
+
+.status {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    text-transform: capitalize;
+}
+
+.status.aktif {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.status.nonaktif {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+
+/* ACTION */
+
+.actions {
+    display: flex;
+    gap: 7px;
+}
+
+.actions button {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+.btn-edit {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.btn-delete {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.btn-edit:hover {
+    background: #dbeafe;
+}
+
+.btn-delete:hover {
+    background: #fee2e2;
+}
+
+
+.empty {
+    text-align: center;
+
+    padding: 35px !important;
+
+    color: #64748b;
+}
+
+/* =========================
+   HEADER BUTTON
+========================= */
+
+.kelas-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+.btn-tambah {
+    border: none;
+
+    background: #2563eb;
+    color: white;
+
+    padding: 10px 16px;
+
+    border-radius: 7px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.btn-tambah:hover {
+    background: #1d4ed8;
+}
+
+
+/* =========================
+   MODAL OVERLAY
+========================= */
+
+.modal-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(15, 23, 42, 0.45);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 999;
+}
+
+
+/* =========================
+   MODAL
+========================= */
+
+.modal {
+    width: 500px;
+
+    max-width: calc(100% - 30px);
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.2);
+
+    overflow: hidden;
+}
+
+
+/* =========================
+   MODAL HEADER
+========================= */
+
+.modal-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    padding: 20px 22px;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+.modal-header h2 {
+    margin: 0 0 4px;
+
+    font-size: 20px;
+
+    color: #0f172a;
+}
+
+
+.modal-header p {
+    margin: 0;
+
+    font-size: 13px;
+
+    color: #64748b;
+}
+
+
+.modal-close {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+
+    background: #f1f5f9;
+
+    color: #64748b;
+
+    border-radius: 6px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+
+.modal-close:hover {
+    background: #e2e8f0;
+
+    color: #0f172a;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.modal form {
+    padding: 22px;
+}
+
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+.form-group input,
+.form-group select {
+    width: 100%;
+
+    height: 40px;
+
+    padding: 0 11px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 7px;
+
+    outline: none;
+
+    background: white;
+
+    color: #0f172a;
+
+    font-size: 13px;
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+
+/* =========================
+   FORM ROW
+========================= */
+
+.form-row {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 14px;
+}
+
+
+/* =========================
+   MODAL BUTTON
+========================= */
+
+.modal-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 24px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid #e2e8f0;
+}
+
+
+.modal-actions button {
+    height: 40px;
+
+    padding: 0 16px;
+
+    border-radius: 7px;
+
+    border: none;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.btn-batal {
+    background: #f1f5f9;
+
+    color: #475569;
+}
+
+
+.btn-batal:hover {
+    background: #e2e8f0;
+}
+
+
+.btn-simpan {
+    background: #2563eb;
+
+    color: white;
+}
+
+
+.btn-simpan:hover {
+    background: #1d4ed8;
+}

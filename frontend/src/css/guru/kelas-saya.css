@@ -1,0 +1,1451 @@
+.kelas-saya-page {
+    width: 100%;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.kelas-saya-header {
+    margin-bottom: 24px;
+}
+
+.kelas-saya-header h1 {
+    margin: 0 0 5px;
+    font-size: 24px;
+}
+
+.kelas-saya-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+
+/* =========================
+   KELAS INFO
+========================= */
+
+.kelas-info-card {
+    background: white;
+
+    border: 1px solid #dbe1ea;
+
+    border-radius: 10px;
+
+    padding: 20px 22px;
+
+    margin-bottom: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+
+.kelas-info-main {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+.kelas-icon {
+    width: 48px;
+
+    height: 48px;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 20px;
+}
+
+
+.kelas-label {
+    display: block;
+
+    font-size: 11px;
+
+    color: #64748b;
+
+    margin-bottom: 3px;
+}
+
+
+.kelas-info-main h2 {
+    margin: 0;
+
+    font-size: 21px;
+
+    color: #0f172a;
+}
+
+
+.kelas-info-main p {
+    margin: 4px 0 0;
+
+    font-size: 13px;
+
+    color: #64748b;
+}
+
+
+.kelas-info-items {
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+}
+
+
+.kelas-info-item {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+
+.kelas-info-item span {
+    font-size: 11px;
+
+    color: #64748b;
+}
+
+
+.kelas-info-item strong {
+    font-size: 14px;
+
+    color: #334155;
+}
+
+
+.kelas-status {
+    text-transform: capitalize;
+}
+
+
+.kelas-status.aktif {
+    color: #16a34a !important;
+}
+
+
+.kelas-status.nonaktif {
+    color: #dc2626 !important;
+}
+
+
+/* =========================
+   SEARCH
+========================= */
+
+.kelas-saya-toolbar {
+    margin-bottom: 14px;
+}
+
+
+.search-box {
+    width: 300px;
+
+    height: 38px;
+
+    background: white;
+
+    border: 1px solid #dbe1ea;
+
+    border-radius: 8px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 12px;
+
+    color: #94a3b8;
+
+    box-sizing: border-box;
+}
+
+
+.search-box input {
+    border: none;
+
+    outline: none;
+
+    width: 100%;
+
+    margin-left: 8px;
+
+    font-size: 13px;
+
+    background: transparent;
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+.kelas-saya-table-container {
+    background: white;
+
+    border: 1px solid #dbe1ea;
+
+    border-radius: 10px;
+
+    overflow-x: auto;
+}
+
+
+.kelas-saya-table-container table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 950px;
+}
+
+
+.kelas-saya-table-container th {
+    text-align: left;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    color: #64748b;
+
+    padding: 13px 14px;
+
+    border-bottom: 1px solid #e2e8f0;
+
+    white-space: nowrap;
+}
+
+
+.kelas-saya-table-container td {
+    padding: 12px 14px;
+
+    font-size: 13px;
+
+    border-bottom: 1px solid #eef2f7;
+
+    white-space: nowrap;
+}
+
+
+/* =========================
+   SISWA NAME
+========================= */
+
+.siswa-name {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.avatar {
+    width: 30px;
+
+    height: 30px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #dbeafe;
+
+    color: #2563eb;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-weight: 600;
+}
+
+
+/* =========================
+   STATUS
+========================= */
+
+.status {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    text-transform: capitalize;
+}
+
+
+.status.aktif {
+    background: #dcfce7;
+
+    color: #16a34a;
+}
+
+
+.status.nonaktif {
+    background: #fee2e2;
+
+    color: #dc2626;
+}
+
+
+/* =========================
+   ACTION
+========================= */
+
+.actions {
+    display: flex;
+
+    gap: 8px;
+}
+
+
+.actions button {
+    width: 32px;
+
+    height: 32px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s ease,
+        transform 0.15s ease;
+}
+
+
+.actions button:hover {
+    transform: translateY(-1px);
+}
+
+
+.btn-edit {
+    background: #eff6ff;
+
+    color: #2563eb;
+}
+
+
+.btn-edit:hover {
+    background: #dbeafe;
+}
+
+
+.btn-password {
+    background: #fff7ed;
+
+    color: #ea580c;
+}
+
+
+.btn-password:hover {
+    background: #ffedd5;
+}
+
+
+/* =========================
+   EMPTY
+========================= */
+
+.empty {
+    text-align: center;
+
+    color: #64748b;
+
+    padding: 30px !important;
+}
+
+
+/* =========================
+   LOADING
+========================= */
+
+.kelas-saya-loading {
+    background: white;
+
+    border: 1px solid #dbe1ea;
+
+    border-radius: 10px;
+
+    padding: 40px;
+
+    text-align: center;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   NO CLASS
+========================= */
+
+.kelas-empty {
+    background: white;
+
+    border: 1px solid #dbe1ea;
+
+    border-radius: 10px;
+
+    min-height: 250px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #64748b;
+
+    text-align: center;
+}
+
+
+.kelas-empty svg {
+    font-size: 35px;
+
+    margin-bottom: 12px;
+
+    color: #94a3b8;
+}
+
+
+.kelas-empty h3 {
+    margin: 0 0 5px;
+
+    font-size: 17px;
+
+    color: #334155;
+}
+
+
+.kelas-empty p {
+    margin: 0;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   MODAL
+========================= */
+
+.modal-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(15, 23, 42, 0.45);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    z-index: 1000;
+}
+
+
+.modal {
+    width: 600px;
+
+    max-width: calc(100% - 30px);
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.2);
+
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   PASSWORD MODAL
+========================= */
+
+.password-modal {
+    width: 500px;
+}
+
+
+/* =========================
+   MODAL HEADER
+========================= */
+
+.modal-header {
+    padding: 18px 22px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+.modal-header h2 {
+    margin: 0;
+
+    font-size: 18px;
+}
+
+
+.modal-header p {
+    margin: 4px 0 0;
+
+    color: #64748b;
+
+    font-size: 12px;
+}
+
+
+.modal-header > button {
+    border: none;
+
+    background: none;
+
+    width: 32px;
+
+    height: 32px;
+
+    border-radius: 6px;
+
+    color: #64748b;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 16px;
+}
+
+
+.modal-header > button:hover {
+    background: #f1f5f9;
+
+    color: #334155;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.modal form {
+    padding: 22px;
+}
+
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 16px;
+}
+
+
+.form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+
+.form-group.full {
+    grid-column: span 2;
+}
+
+
+.form-group label {
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid #dbe1ea;
+
+    border-radius: 7px;
+
+    padding: 10px 11px;
+
+    outline: none;
+
+    font-size: 13px;
+
+    font-family: inherit;
+}
+
+
+.form-group textarea {
+    min-height: 80px;
+
+    resize: vertical;
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 2px rgba(
+            37,
+            99,
+            235,
+            0.1
+        );
+}
+
+
+.form-group input:disabled {
+    background: #f8fafc;
+
+    color: #64748b;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   PASSWORD INFO
+========================= */
+
+.password-info {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    background: #fff7ed;
+
+    border: 1px solid #fed7aa;
+
+    border-radius: 8px;
+
+    padding: 13px;
+
+    margin-bottom: 18px;
+
+    color: #c2410c;
+}
+
+
+.password-info > svg {
+    margin-top: 2px;
+
+    flex-shrink: 0;
+}
+
+
+.password-info strong {
+    display: block;
+
+    font-size: 13px;
+
+    color: #9a3412;
+}
+
+
+.password-info p {
+    margin: 3px 0 0;
+
+    font-size: 12px;
+
+    color: #c2410c;
+}
+
+
+/* =========================
+   PASSWORD INPUT
+========================= */
+
+.password-input {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.password-input input {
+    padding-right: 80px;
+}
+
+
+.password-input button {
+    position: absolute;
+
+    right: 8px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #2563eb;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   MODAL FOOTER
+========================= */
+
+.modal-footer {
+    margin-top: 22px;
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+}
+
+
+.btn-cancel,
+.btn-save,
+.btn-password-save {
+    border: none;
+
+    padding: 10px 16px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    font-size: 13px;
+}
+
+
+.btn-cancel {
+    background: #f1f5f9;
+
+    color: #475569;
+}
+
+
+.btn-cancel:hover {
+    background: #e2e8f0;
+}
+
+
+.btn-save {
+    background: #2563eb;
+
+    color: white;
+}
+
+
+.btn-save:hover {
+    background: #1d4ed8;
+}
+
+
+.btn-password-save {
+    background: #ea580c;
+
+    color: white;
+}
+
+
+.btn-password-save:hover {
+    background: #c2410c;
+}
+
+
+.btn-save:disabled,
+.btn-password-save:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+    .kelas-info-card {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .kelas-info-items {
+        width: 100%;
+
+        justify-content: space-between;
+
+        gap: 20px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .form-group.full {
+        grid-column: span 1;
+    }
+
+
+    .search-box {
+        width: 100%;
+    }
+
+
+    .kelas-info-items {
+        flex-wrap: wrap;
+
+        justify-content: flex-start;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .kelas-info-card {
+        padding: 16px;
+    }
+
+
+    .kelas-info-items {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        width: 100%;
+    }
+
+
+    .modal {
+        max-width: calc(100% - 20px);
+    }
+
+}
+
+/* =====================================================
+   TOOLBAR
+===================================================== */
+
+.kelas-saya-toolbar {
+    width: 100%;
+
+    margin-bottom: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+}
+
+
+.kelas-toolbar-left {
+    flex: 1;
+}
+
+
+/* =====================================================
+   TAMBAH SISWA
+===================================================== */
+
+.btn-add-siswa {
+    height: 38px;
+
+    padding: 0 15px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #2563eb;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s ease,
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+
+.btn-add-siswa:hover {
+    background: #1d4ed8;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+
+.btn-add-siswa:active {
+    transform: translateY(0);
+}
+
+
+/* =====================================================
+   MODAL
+===================================================== */
+
+.modal-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        rgba(15, 23, 42, 0.45);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px;
+
+    box-sizing: border-box;
+
+    z-index: 1000;
+}
+
+
+.modal {
+    width: 600px;
+
+    max-width: 100%;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.2);
+
+    overflow-x: hidden;
+}
+
+
+/* =====================================================
+   MODAL HEADER
+===================================================== */
+
+.modal-header {
+    padding: 18px 22px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    border-bottom:
+        1px solid #e2e8f0;
+}
+
+
+.modal-header h2 {
+    margin: 0;
+
+    font-size: 18px;
+
+    color: #0f172a;
+}
+
+
+.modal-header p {
+    margin: 4px 0 0;
+
+    color: #64748b;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+.modal-header p strong {
+    color: #2563eb;
+}
+
+
+.modal-header > button {
+    border: none;
+
+    background: none;
+
+    width: 32px;
+    height: 32px;
+
+    flex-shrink: 0;
+
+    border-radius: 6px;
+
+    color: #64748b;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 16px;
+}
+
+
+.modal-header > button:hover {
+    background: #f1f5f9;
+
+    color: #334155;
+}
+
+
+.modal-header > button:disabled {
+    cursor: not-allowed;
+
+    opacity: 0.5;
+}
+
+
+/* =====================================================
+   FORM
+===================================================== */
+
+.modal form {
+    padding: 22px;
+}
+
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 16px;
+}
+
+
+.form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+}
+
+
+.form-group.full {
+    grid-column: span 2;
+}
+
+
+.form-group label {
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid #dbe1ea;
+
+    border-radius: 7px;
+
+    padding: 10px 11px;
+
+    outline: none;
+
+    font-size: 13px;
+
+    font-family: inherit;
+
+    background: white;
+}
+
+
+.form-group textarea {
+    min-height: 80px;
+
+    resize: vertical;
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 2px rgba(
+            37,
+            99,
+            235,
+            0.1
+        );
+}
+
+
+.form-group input:disabled {
+    background: #f8fafc;
+
+    color: #64748b;
+
+    cursor: not-allowed;
+}
+
+
+/* =====================================================
+   PASSWORD
+===================================================== */
+
+.password-input {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.password-input input {
+    padding-right: 75px;
+}
+
+
+.password-input button {
+    position: absolute;
+
+    right: 8px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #2563eb;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.password-input button:hover {
+    color: #1d4ed8;
+}
+
+
+/* =====================================================
+   MODAL FOOTER
+===================================================== */
+
+.modal-footer {
+    margin-top: 22px;
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+}
+
+
+.btn-cancel,
+.btn-save,
+.btn-password-save {
+    border: none;
+
+    padding: 10px 16px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    font-size: 13px;
+}
+
+
+.btn-cancel {
+    background: #f1f5f9;
+
+    color: #475569;
+}
+
+
+.btn-cancel:hover {
+    background: #e2e8f0;
+}
+
+
+.btn-save {
+    background: #2563eb;
+
+    color: white;
+}
+
+
+.btn-save:hover {
+    background: #1d4ed8;
+}
+
+
+.btn-password-save {
+    background: #ea580c;
+
+    color: white;
+}
+
+
+.btn-password-save:hover {
+    background: #c2410c;
+}
+
+
+.btn-save:disabled,
+.btn-password-save:disabled,
+.btn-cancel:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+
+/* =====================================================
+   PASSWORD INFO
+===================================================== */
+
+.password-info {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    background: #fff7ed;
+
+    border: 1px solid #fed7aa;
+
+    border-radius: 8px;
+
+    padding: 13px;
+
+    margin-bottom: 18px;
+
+    color: #c2410c;
+}
+
+
+.password-info > svg {
+    margin-top: 2px;
+
+    flex-shrink: 0;
+}
+
+
+.password-info strong {
+    display: block;
+
+    font-size: 13px;
+
+    color: #9a3412;
+}
+
+
+.password-info p {
+    margin: 3px 0 0;
+
+    font-size: 12px;
+
+    color: #c2410c;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .kelas-saya-toolbar {
+        align-items: stretch;
+
+        flex-direction: column;
+    }
+
+
+    .kelas-toolbar-left {
+        width: 100%;
+    }
+
+
+    .search-box {
+        width: 100%;
+    }
+
+
+    .btn-add-siswa {
+        width: 100%;
+    }
+
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .form-group.full {
+        grid-column: span 1;
+    }
+
+
+    .modal {
+        max-height: 94vh;
+    }
+
+
+    .modal form {
+        padding: 17px;
+    }
+
+
+    .modal-header {
+        padding: 17px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .modal-footer {
+        flex-direction: column;
+    }
+
+
+    .btn-cancel,
+    .btn-save,
+    .btn-password-save {
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,317 @@
+.semester-page {
+    width: 100%;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.semester-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.semester-header h1 {
+    margin: 0 0 5px;
+    font-size: 24px;
+}
+
+.semester-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+/* =========================
+   BUTTON TAMBAH
+========================= */
+
+.btn-tambah {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    border: none;
+    border-radius: 7px;
+
+    padding: 10px 16px;
+
+    background: #2563eb;
+    color: white;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.btn-tambah:hover {
+    background: #1d4ed8;
+}
+
+.btn-tambah:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.semester-table {
+    background: white;
+
+    border: 1px solid #dbe1ea;
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.semester-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.semester-table th {
+    text-align: left;
+
+    padding: 13px 14px;
+
+    font-size: 12px;
+
+    color: #64748b;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.semester-table td {
+    padding: 13px 14px;
+
+    font-size: 13px;
+
+    border-bottom: 1px solid #eef2f7;
+}
+
+/* =========================
+   STATUS
+========================= */
+
+.status {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+.status.aktif {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.status.nonaktif {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* =========================
+   ACTION
+========================= */
+
+.actions {
+    display: flex;
+    gap: 7px;
+}
+
+.actions button {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+.actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-edit {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.btn-delete {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.btn-edit:hover {
+    background: #dbeafe;
+}
+
+.btn-delete:hover {
+    background: #fee2e2;
+}
+
+/* =========================
+   EMPTY / LOADING
+========================= */
+
+.empty {
+    text-align: center;
+
+    padding: 35px !important;
+
+    color: #64748b;
+}
+
+/* =========================
+   MODAL
+========================= */
+
+.modal-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(15, 23, 42, 0.45);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    z-index: 1000;
+}
+
+.modal {
+    width: 450px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.modal h2 {
+    margin: 0 0 20px;
+
+    font-size: 20px;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 10px 12px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+}
+
+.form-group input:disabled,
+.form-group select:disabled {
+    background: #f8fafc;
+    cursor: not-allowed;
+}
+
+/* =========================
+   MODAL ACTION
+========================= */
+
+.modal-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 22px;
+}
+
+.modal-actions button {
+    padding: 10px 16px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.modal-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.btn-batal {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.btn-batal:hover {
+    background: #cbd5e1;
+}
+
+.btn-simpan {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-simpan:hover {
+    background: #1d4ed8;
+}

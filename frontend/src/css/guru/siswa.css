@@ -1,0 +1,1007 @@
+.guru-siswa-page {
+    width: 100%;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.guru-siswa-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 24px;
+
+}
+
+
+.guru-siswa-header h1 {
+
+    margin: 0 0 5px;
+
+    font-size: 24px;
+
+    color: #111827;
+
+}
+
+
+.guru-siswa-header p {
+
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+}
+
+
+/* =====================================================
+   INFO
+===================================================== */
+
+.guru-siswa-info {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 9px 13px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    border: 1px solid #dbeafe;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.guru-siswa-error {
+
+    margin-bottom: 15px;
+
+    padding: 12px 14px;
+
+    background: #fef2f2;
+
+    border: 1px solid #fecaca;
+
+    color: #dc2626;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+
+}
+
+
+/* =====================================================
+   TOOLBAR
+===================================================== */
+
+.guru-siswa-toolbar {
+
+    margin-bottom: 14px;
+
+}
+
+
+.guru-search-box {
+
+    width: 300px;
+
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 0 12px;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe1ea;
+
+    border-radius: 8px;
+
+    color: #94a3b8;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+
+.guru-search-box:focus-within {
+
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.08);
+
+}
+
+
+.guru-search-box input {
+
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    font-size: 13px;
+
+    color: #334155;
+
+}
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+.guru-siswa-table-container {
+
+    background: #ffffff;
+
+    border: 1px solid #dbe1ea;
+
+    border-radius: 10px;
+
+    overflow-x: auto;
+
+}
+
+
+.guru-siswa-table-container table {
+
+    width: 100%;
+
+    min-width: 850px;
+
+    border-collapse: collapse;
+
+}
+
+
+.guru-siswa-table-container th {
+
+    text-align: left;
+
+    padding: 13px 14px;
+
+    color: #64748b;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    border-bottom: 1px solid #e2e8f0;
+
+    white-space: nowrap;
+
+    background: #ffffff;
+
+}
+
+
+.guru-siswa-table-container td {
+
+    padding: 12px 14px;
+
+    font-size: 13px;
+
+    color: #334155;
+
+    border-bottom: 1px solid #eef2f7;
+
+    white-space: nowrap;
+
+}
+
+
+.guru-siswa-table-container tbody tr {
+
+    transition:
+
+        background 0.15s ease;
+
+}
+
+
+.guru-siswa-table-container tbody tr:hover {
+
+    background: #f8fafc;
+
+}
+
+
+.guru-siswa-table-container tbody tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+
+/* =====================================================
+   STUDENT NAME
+===================================================== */
+
+.guru-student-name {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+.guru-student-avatar {
+
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #dbeafe;
+
+    color: #2563eb;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+}
+
+
+.guru-student-name > div:last-child {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+
+}
+
+
+.guru-student-name strong {
+
+    color: #334155;
+
+    font-size: 13px;
+
+}
+
+
+.guru-student-name span {
+
+    color: #94a3b8;
+
+    font-size: 11px;
+
+}
+
+
+/* =====================================================
+   KELAS
+===================================================== */
+
+.guru-class-name {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #475569;
+
+}
+
+
+.guru-class-name svg {
+
+    color: #64748b;
+
+    font-size: 12px;
+
+}
+
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.guru-status {
+
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    text-transform: capitalize;
+
+}
+
+
+.guru-status.aktif {
+
+    background: #dcfce7;
+
+    color: #16a34a;
+
+}
+
+
+.guru-status.nonaktif {
+
+    background: #fee2e2;
+
+    color: #dc2626;
+
+}
+
+
+/* =====================================================
+   EDIT BUTTON
+===================================================== */
+
+.guru-btn-edit {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    height: 32px;
+
+    padding: 0 11px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    transition:
+
+        background 0.15s ease,
+
+        transform 0.12s ease;
+
+}
+
+
+.guru-btn-edit:hover {
+
+    background: #dbeafe;
+
+}
+
+
+.guru-btn-edit:active {
+
+    transform: scale(0.96);
+
+}
+
+
+/* =====================================================
+   EMPTY
+===================================================== */
+
+.guru-siswa-empty {
+
+    text-align: center;
+
+    padding: 35px !important;
+
+    color: #64748b !important;
+
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.guru-siswa-loading {
+
+    min-height: 300px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+}
+
+
+/* =====================================================
+   MODAL OVERLAY
+===================================================== */
+
+.guru-modal-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 1000;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        rgba(15, 23, 42, 0.45);
+
+    animation:
+        guruOverlayIn 0.18s ease;
+
+}
+
+
+@keyframes guruOverlayIn {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+
+/* =====================================================
+   MODAL
+===================================================== */
+
+.guru-modal {
+
+    width: 500px;
+
+    max-width: 100%;
+
+    background: #ffffff;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 20px 50px rgba(15, 23, 42, 0.18);
+
+    animation:
+        guruModalIn 0.2s ease;
+
+}
+
+
+@keyframes guruModalIn {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(8px)
+            scale(0.98);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+/* =====================================================
+   MODAL HEADER
+===================================================== */
+
+.guru-modal-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 18px 20px;
+
+    border-bottom: 1px solid #e2e8f0;
+
+}
+
+
+.guru-modal-header h2 {
+
+    margin: 0;
+
+    color: #1e293b;
+
+    font-size: 18px;
+
+}
+
+
+.guru-modal-header p {
+
+    margin: 3px 0 0;
+
+    color: #94a3b8;
+
+    font-size: 12px;
+
+}
+
+
+.guru-modal-close {
+
+    width: 32px;
+
+    height: 32px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: transparent;
+
+    color: #64748b;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+}
+
+
+.guru-modal-close:hover {
+
+    background: #f1f5f9;
+
+    color: #334155;
+
+}
+
+
+/* =====================================================
+   MODAL BODY
+===================================================== */
+
+.guru-modal-body {
+
+    padding: 20px;
+
+}
+
+
+/* =====================================================
+   PROFILE
+===================================================== */
+
+.guru-profile-box {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 15px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 9px;
+
+}
+
+
+.guru-profile-avatar {
+
+    width: 48px;
+
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #2563eb;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+}
+
+
+.guru-profile-box > div:last-child {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+}
+
+
+.guru-profile-box strong {
+
+    color: #1e293b;
+
+    font-size: 14px;
+
+}
+
+
+.guru-profile-box span {
+
+    color: #64748b;
+
+    font-size: 12px;
+
+}
+
+
+/* =====================================================
+   ACCOUNT SECTION
+===================================================== */
+
+.guru-account-section {
+
+    margin-top: 20px;
+
+}
+
+
+.guru-section-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.guru-section-title > svg {
+
+    color: #2563eb;
+
+    font-size: 16px;
+
+}
+
+
+.guru-section-title > div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+
+}
+
+
+.guru-section-title strong {
+
+    color: #334155;
+
+    font-size: 14px;
+
+}
+
+
+.guru-section-title span {
+
+    color: #94a3b8;
+
+    font-size: 11px;
+
+}
+
+
+/* =====================================================
+   ACTION CARD
+===================================================== */
+
+.guru-action-card {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 15px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 9px;
+
+}
+
+
+.guru-action-card > div {
+
+    min-width: 0;
+
+}
+
+
+.guru-action-card strong {
+
+    display: block;
+
+    color: #334155;
+
+    font-size: 13px;
+
+}
+
+
+.guru-action-card p {
+
+    margin: 4px 0 0;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+}
+
+
+/* =====================================================
+   RESET BUTTON
+===================================================== */
+
+.guru-reset-button {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    flex-shrink: 0;
+
+    height: 35px;
+
+    padding: 0 12px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #2563eb;
+
+    color: #ffffff;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    transition:
+
+        background 0.15s ease,
+
+        transform 0.12s ease;
+
+}
+
+
+.guru-reset-button:hover {
+
+    background: #1d4ed8;
+
+}
+
+
+.guru-reset-button:active {
+
+    transform: scale(0.97);
+
+}
+
+
+.guru-reset-button:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+}
+
+
+/* =====================================================
+   MODAL FOOTER
+===================================================== */
+
+.guru-modal-footer {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    padding: 14px 20px;
+
+    border-top: 1px solid #e2e8f0;
+
+}
+
+
+.guru-close-button {
+
+    padding: 9px 15px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #f1f5f9;
+
+    color: #475569;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.guru-close-button:hover {
+
+    background: #e2e8f0;
+
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 650px) {
+
+    .guru-siswa-header {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 12px;
+
+    }
+
+
+    .guru-search-box {
+
+        width: 100%;
+
+    }
+
+
+    .guru-action-card {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+    }
+
+
+    .guru-reset-button {
+
+        width: 100%;
+
+    }
+
+}

@@ -1,0 +1,1499 @@
+/* =====================================================
+   TIMELINE PAGE
+===================================================== */
+
+.timeline-page {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.timeline-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.timeline-header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.timeline-header p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #64748b;
+}
+
+
+/* =====================================================
+   BUTTON HARI INI
+===================================================== */
+
+.timeline-today-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    height: 34px;
+    padding: 0 12px;
+
+    border: 1px solid #dbe2ea;
+    border-radius: 7px;
+
+    background: #ffffff;
+    color: #2563eb;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s ease,
+        border-color 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+.timeline-today-button:hover {
+    background: #f8fafc;
+    border-color: #bfdbfe;
+}
+
+.timeline-today-button:active {
+    transform: translateY(1px);
+}
+
+
+/* =====================================================
+   ERROR
+===================================================== */
+
+.timeline-error {
+    margin-bottom: 15px;
+    padding: 12px 14px;
+
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+
+    background: #fef2f2;
+    color: #dc2626;
+
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   REKAP SEMESTER
+===================================================== */
+
+.timeline-summary {
+    margin-bottom: 16px;
+    padding: 16px;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe2ea;
+    border-radius: 12px;
+
+    box-sizing: border-box;
+}
+
+.timeline-summary-header {
+    margin-bottom: 13px;
+}
+
+.timeline-summary-header span {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #64748b;
+
+    font-size: 10px;
+}
+
+.timeline-summary-header strong {
+    display: block;
+
+    color: #1e293b;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   SUMMARY GRID
+===================================================== */
+
+.timeline-summary-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 10px;
+}
+
+
+/* =====================================================
+   SUMMARY ITEM
+===================================================== */
+
+.timeline-summary-item {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    min-height: 68px;
+
+    padding: 11px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+
+    background: #f8fafc;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   SUMMARY ICON
+===================================================== */
+
+.timeline-summary-icon {
+    width: 34px;
+    height: 34px;
+
+    flex-shrink: 0;
+
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   SUMMARY TEXT
+===================================================== */
+
+.timeline-summary-item span {
+    display: block;
+
+    margin-bottom: 1px;
+
+    color: #64748b;
+
+    font-size: 9px;
+}
+
+.timeline-summary-item strong {
+    display: inline-block;
+
+    margin-right: 4px;
+
+    color: #1e293b;
+
+    font-size: 18px;
+    line-height: 20px;
+}
+
+.timeline-summary-item small {
+    color: #94a3b8;
+
+    font-size: 8px;
+}
+
+
+/* =====================================================
+   SUMMARY HADIR
+===================================================== */
+
+.timeline-summary-item.hadir {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+.timeline-summary-item.hadir
+.timeline-summary-icon {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+
+/* =====================================================
+   SUMMARY ALPHA
+===================================================== */
+
+.timeline-summary-item.alpha {
+    background: #fff7f7;
+    border-color: #fecaca;
+}
+
+.timeline-summary-item.alpha
+.timeline-summary-icon {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+
+/* =====================================================
+   SUMMARY IZIN
+===================================================== */
+
+.timeline-summary-item.izin {
+    background: #fffbeb;
+    border-color: #fde68a;
+}
+
+.timeline-summary-item.izin
+.timeline-summary-icon {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+
+/* =====================================================
+   SUMMARY TOTAL
+===================================================== */
+
+.timeline-summary-item.total {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+}
+
+.timeline-summary-item.total
+.timeline-summary-icon {
+    background: #e2e8f0;
+    color: #64748b;
+}
+
+
+/* =====================================================
+   CALENDAR CARD
+===================================================== */
+
+.timeline-calendar-card {
+    width: 100%;
+
+    padding: 18px;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe2ea;
+    border-radius: 12px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   CALENDAR HEADER
+===================================================== */
+
+.timeline-calendar-header {
+    display: grid;
+
+    grid-template-columns:
+        34px minmax(0, 1fr) 34px;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 12px;
+}
+
+.timeline-calendar-header h2 {
+    margin: 0;
+
+    text-align: center;
+
+    color: #1e293b;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+.timeline-calendar-header button {
+    width: 34px;
+    height: 34px;
+
+    padding: 0;
+
+    border: 1px solid #dbe2ea;
+    border-radius: 7px;
+
+    background: #ffffff;
+    color: #475569;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition:
+        background 0.15s ease,
+        border-color 0.15s ease,
+        color 0.15s ease;
+}
+
+.timeline-calendar-header button:hover {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+    color: #2563eb;
+}
+
+.timeline-calendar-header button:active {
+    transform: scale(0.96);
+}
+
+
+/* =====================================================
+   LEGEND
+===================================================== */
+
+.timeline-legend {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+    margin-bottom: 15px;
+}
+
+.timeline-legend span {
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+
+    color: #64748b;
+
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.timeline-legend i {
+    display: inline-block;
+
+    width: 7px;
+    height: 7px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+}
+
+
+/* =====================================================
+   LEGEND HADIR
+===================================================== */
+
+.timeline-legend .hadir {
+    background: #22c55e;
+}
+
+
+/* =====================================================
+   LEGEND IZIN
+===================================================== */
+
+.timeline-legend .izin {
+    background: #f59e0b;
+}
+
+
+/* =====================================================
+   LEGEND ALPHA
+===================================================== */
+
+.timeline-legend .alpha {
+    background: #ef4444;
+}
+
+
+/* =====================================================
+   LEGEND LIBUR
+===================================================== */
+
+.timeline-legend .holiday {
+    background: #94a3b8;
+}
+
+
+/* =====================================================
+   LEGEND BELUM ABSEN
+===================================================== */
+
+.timeline-legend .upcoming {
+    background: #64748b;
+}
+
+
+/* =====================================================
+   NAMA HARI
+===================================================== */
+
+.timeline-week {
+    display: grid;
+
+    grid-template-columns:
+        repeat(7, minmax(0, 1fr));
+
+    gap: 6px;
+
+    margin-bottom: 5px;
+}
+
+.timeline-week div {
+    height: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #64748b;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    user-select: none;
+}
+
+.timeline-week .sunday {
+    color: #ef4444;
+}
+
+
+/* =====================================================
+   CALENDAR GRID
+===================================================== */
+
+.timeline-calendar-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(7, minmax(0, 1fr));
+
+    gap: 6px;
+
+    width: 100%;
+}
+
+
+/* =====================================================
+   DAY
+===================================================== */
+
+.timeline-day {
+    position: relative;
+
+    width: 100%;
+    min-width: 0;
+    height: 76px;
+
+    padding: 7px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    box-sizing: border-box;
+
+    transition:
+        background 0.15s ease,
+        border-color 0.15s ease,
+        box-shadow 0.15s ease,
+        transform 0.15s ease;
+}
+
+.timeline-day:hover {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+}
+
+.timeline-day:active {
+    transform: scale(0.98);
+}
+
+
+/* =====================================================
+   CELL KOSONG
+===================================================== */
+
+.timeline-day.empty {
+    visibility: hidden;
+
+    pointer-events: none;
+
+    border-color: transparent;
+    background: transparent;
+}
+
+
+/* =====================================================
+   NOMOR TANGGAL
+===================================================== */
+
+.timeline-day-number {
+    width: 27px;
+    height: 27px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: #1e293b;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    line-height: 1;
+
+    transition:
+        background 0.15s ease,
+        color 0.15s ease;
+}
+
+
+/* =====================================================
+   STATUS TANGGAL
+===================================================== */
+
+.timeline-day-status {
+    margin-top: 4px;
+
+    color: #64748b;
+
+    font-size: 9px;
+    font-weight: 600;
+
+    line-height: 12px;
+
+    text-align: center;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   JAM ABSEN
+===================================================== */
+
+.timeline-day-time {
+    margin-top: 3px;
+
+    color: #64748b;
+
+    font-size: 8px;
+
+    line-height: 10px;
+
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   HADIR
+===================================================== */
+
+.timeline-day.hadir {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+.timeline-day.hadir .timeline-day-number {
+    color: #16a34a;
+}
+
+.timeline-day.hadir .timeline-day-status {
+    color: #16a34a;
+}
+
+.timeline-day.hadir:hover {
+    background: #ecfdf5;
+    border-color: #86efac;
+}
+
+
+/* =====================================================
+   IZIN
+===================================================== */
+
+.timeline-day.izin {
+    background: #fffbeb;
+    border-color: #fde68a;
+}
+
+.timeline-day.izin .timeline-day-number {
+    color: #d97706;
+}
+
+.timeline-day.izin .timeline-day-status {
+    color: #d97706;
+}
+
+.timeline-day.izin:hover {
+    background: #fefce8;
+    border-color: #fcd34d;
+}
+
+
+/* =====================================================
+   IZIN PENDING
+===================================================== */
+
+.timeline-day.izin-pending {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+}
+
+.timeline-day.izin-pending .timeline-day-number {
+    color: #64748b;
+}
+
+.timeline-day.izin-pending .timeline-day-status {
+    color: #64748b;
+}
+
+
+/* =====================================================
+   ALPHA
+===================================================== */
+
+.timeline-day.alpha {
+    background: #fff7f7;
+    border-color: #fecaca;
+}
+
+.timeline-day.alpha .timeline-day-number {
+    color: #dc2626;
+}
+
+.timeline-day.alpha .timeline-day-status {
+    color: #dc2626;
+}
+
+.timeline-day.alpha:hover {
+    background: #fef2f2;
+    border-color: #fca5a5;
+}
+
+
+/* =====================================================
+   HOLIDAY
+===================================================== */
+
+.timeline-day.holiday {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+}
+
+.timeline-day.holiday .timeline-day-number {
+    color: #94a3b8;
+}
+
+.timeline-day.holiday .timeline-day-status {
+    color: #94a3b8;
+}
+
+
+/* =====================================================
+   WEEKEND
+===================================================== */
+
+.timeline-day.weekend {
+    background: #fafafa;
+    border-color: #e2e8f0;
+}
+
+.timeline-day.weekend .timeline-day-number {
+    color: #94a3b8;
+}
+
+.timeline-day.weekend .timeline-day-status {
+    color: #94a3b8;
+}
+
+
+/* =====================================================
+   OUTSIDE SEMESTER
+===================================================== */
+
+.timeline-day.outside {
+    background: #fafafa;
+    border-color: #f1f5f9;
+}
+
+.timeline-day.outside .timeline-day-number {
+    color: #94a3b8;
+}
+
+.timeline-day.outside .timeline-day-status {
+    color: #94a3b8;
+}
+
+
+/* =====================================================
+   UPCOMING / BELUM ABSEN
+===================================================== */
+
+.timeline-day.upcoming {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+}
+
+.timeline-day.upcoming .timeline-day-number {
+    color: #64748b;
+}
+
+.timeline-day.upcoming .timeline-day-status {
+    color: #64748b;
+}
+
+.timeline-day.upcoming:hover {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+}
+
+
+/* =====================================================
+   HARI INI
+===================================================== */
+
+.timeline-day.today .timeline-day-number {
+    background: #2563eb;
+    color: #ffffff;
+
+    box-shadow:
+        0 0 0 2px #dbeafe;
+}
+
+
+/* =====================================================
+   SELECTED
+===================================================== */
+
+.timeline-day.selected {
+    border-color: #2563eb;
+
+    box-shadow:
+        inset 0 0 0 1px #2563eb;
+}
+
+
+/* =====================================================
+   TODAY + SELECTED
+===================================================== */
+
+.timeline-day.today.selected {
+    border-color: #1d4ed8;
+
+    box-shadow:
+        inset 0 0 0 1px #1d4ed8,
+        0 0 0 2px #dbeafe;
+}
+
+
+/* =====================================================
+   DETAIL CARD
+===================================================== */
+
+.timeline-detail-card {
+    margin-top: 16px;
+
+    padding: 20px;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe2ea;
+    border-radius: 12px;
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   DETAIL HEADER
+===================================================== */
+
+.timeline-detail-header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding-bottom: 16px;
+
+    border-bottom: 1px solid #eef2f7;
+}
+
+.timeline-detail-header > div:first-child {
+    min-width: 0;
+}
+
+.timeline-detail-header span {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #64748b;
+
+    font-size: 10px;
+}
+
+.timeline-detail-header h2 {
+    margin: 0;
+
+    color: #1e293b;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    line-height: 22px;
+}
+
+
+/* =====================================================
+   STATUS BADGE
+===================================================== */
+
+.timeline-status-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    flex-shrink: 0;
+
+    padding: 7px 10px;
+
+    border-radius: 7px;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+.timeline-status-badge.hadir {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.timeline-status-badge.izin {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.timeline-status-badge.izin-pending,
+.timeline-status-badge.upcoming {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.timeline-status-badge.alpha {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.timeline-status-badge.holiday,
+.timeline-status-badge.weekend,
+.timeline-status-badge.outside {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+
+/* =====================================================
+   ATTENDANCE TIMELINE
+===================================================== */
+
+.attendance-timeline {
+    position: relative;
+
+    padding-top: 15px;
+}
+
+
+/* =====================================================
+   GARIS TIMELINE
+===================================================== */
+
+.attendance-timeline::before {
+    content: "";
+
+    position: absolute;
+
+    left: 16px;
+    top: 27px;
+    bottom: 27px;
+
+    width: 1px;
+
+    background: #e2e8f0;
+}
+
+
+/* =====================================================
+   TIMELINE ITEM
+===================================================== */
+
+.timeline-item {
+    position: relative;
+
+    display: flex;
+
+    gap: 12px;
+
+    padding: 9px 0;
+}
+
+
+/* =====================================================
+   TIMELINE ICON
+===================================================== */
+
+.timeline-icon {
+    position: relative;
+
+    z-index: 2;
+
+    width: 32px;
+    height: 32px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8f0;
+
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   TIMELINE CONTENT
+===================================================== */
+
+.timeline-content {
+    min-width: 0;
+
+    padding-top: 2px;
+}
+
+.timeline-content strong {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #1e293b;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    line-height: 16px;
+}
+
+.timeline-content span {
+    display: block;
+
+    color: #64748b;
+
+    font-size: 10px;
+
+    line-height: 15px;
+}
+
+.timeline-content small {
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+    margin-top: 5px;
+
+    color: #64748b;
+
+    font-size: 9px;
+
+    line-height: 13px;
+}
+
+
+/* =====================================================
+   STATUS TEXT
+===================================================== */
+
+.timeline-success-text {
+    color: #16a34a !important;
+}
+
+.timeline-danger-text {
+    color: #dc2626 !important;
+}
+
+.timeline-complete {
+    margin-top: 6px;
+
+    color: #16a34a !important;
+
+    font-weight: 600;
+}
+
+.timeline-complete svg {
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   WARNA ITEM ABSEN MASUK
+===================================================== */
+
+.timeline-item.masuk .timeline-icon {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+    color: #2563eb;
+}
+
+
+/* =====================================================
+   WARNA ITEM ABSEN PULANG
+===================================================== */
+
+.timeline-item.pulang .timeline-icon {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+    color: #16a34a;
+}
+
+
+/* =====================================================
+   WARNA ITEM IZIN
+===================================================== */
+
+.timeline-item.izin .timeline-icon {
+    background: #fffbeb;
+    border-color: #fde68a;
+    color: #d97706;
+}
+
+
+/* =====================================================
+   IZIN APPROVED
+===================================================== */
+
+.timeline-item.izin-approved .timeline-icon {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+    color: #16a34a;
+}
+
+
+/* =====================================================
+   IZIN REJECTED
+===================================================== */
+
+.timeline-item.izin-rejected .timeline-icon {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #dc2626;
+}
+
+
+/* =====================================================
+   IZIN PENDING
+===================================================== */
+
+.timeline-item.izin-pending .timeline-icon {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+    color: #64748b;
+}
+
+
+/* =====================================================
+   ALPHA
+===================================================== */
+
+.timeline-item.alpha .timeline-icon {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #dc2626;
+}
+
+
+/* =====================================================
+   PENDING
+===================================================== */
+
+.timeline-item.pending .timeline-icon {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+    color: #64748b;
+}
+
+
+/* =====================================================
+   HOLIDAY / WEEKEND
+===================================================== */
+
+.timeline-item.holiday .timeline-icon,
+.timeline-item.weekend .timeline-icon {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+    color: #94a3b8;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.timeline-loading {
+    min-height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   FOCUS ACCESSIBILITY
+===================================================== */
+
+.timeline-day:focus-visible,
+.timeline-calendar-header button:focus-visible,
+.timeline-today-button:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .timeline-summary-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .timeline-calendar-card,
+    .timeline-detail-card,
+    .timeline-summary {
+        padding: 12px;
+    }
+
+
+    .timeline-calendar-grid,
+    .timeline-week {
+        gap: 5px;
+    }
+
+
+    .timeline-day {
+        height: 70px;
+
+        padding: 5px 3px;
+    }
+
+
+    .timeline-day-number {
+        width: 25px;
+        height: 25px;
+
+        font-size: 13px;
+    }
+
+
+    .timeline-day-status {
+        font-size: 8px;
+        line-height: 11px;
+    }
+
+
+    .timeline-day-time {
+        font-size: 7px;
+        line-height: 9px;
+    }
+
+
+    .timeline-legend {
+        gap: 10px;
+    }
+
+
+    .timeline-header {
+        margin-bottom: 14px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 500px) {
+
+    .timeline-header {
+        align-items: center;
+    }
+
+
+    .timeline-header h1 {
+        font-size: 18px;
+    }
+
+
+    .timeline-header p {
+        font-size: 10px;
+    }
+
+
+    .timeline-today-button {
+        width: 34px;
+
+        padding: 0;
+
+        justify-content: center;
+
+        font-size: 0;
+    }
+
+
+    .timeline-today-button svg {
+        font-size: 13px;
+    }
+
+
+    .timeline-calendar-header {
+        grid-template-columns:
+            30px minmax(0, 1fr) 30px;
+
+        gap: 5px;
+    }
+
+
+    .timeline-calendar-header button {
+        width: 30px;
+        height: 30px;
+    }
+
+
+    .timeline-calendar-header h2 {
+        font-size: 14px;
+    }
+
+
+    .timeline-legend {
+        gap: 8px 10px;
+
+        margin-bottom: 12px;
+    }
+
+
+    .timeline-legend span {
+        font-size: 8px;
+    }
+
+
+    .timeline-legend i {
+        width: 6px;
+        height: 6px;
+    }
+
+
+    .timeline-week {
+        gap: 4px;
+    }
+
+
+    .timeline-week div {
+        height: 22px;
+
+        font-size: 8px;
+    }
+
+
+    .timeline-calendar-grid {
+        gap: 4px;
+    }
+
+
+    .timeline-day {
+        height: 62px;
+
+        padding: 4px 2px;
+
+        border-radius: 7px;
+    }
+
+
+    .timeline-day-number {
+        width: 23px;
+        height: 23px;
+
+        font-size: 12px;
+    }
+
+
+    .timeline-day-status {
+        margin-top: 3px;
+
+        font-size: 7px;
+        line-height: 9px;
+    }
+
+
+    .timeline-day-time {
+        margin-top: 2px;
+
+        font-size: 6px;
+        line-height: 8px;
+    }
+
+
+    .timeline-detail-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+
+    .timeline-status-badge {
+        font-size: 9px;
+    }
+
+
+    .timeline-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .timeline-summary-item {
+        min-height: 62px;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 360px) {
+
+    .timeline-calendar-card,
+    .timeline-detail-card,
+    .timeline-summary {
+        padding: 9px;
+    }
+
+
+    .timeline-calendar-grid,
+    .timeline-week {
+        gap: 3px;
+    }
+
+
+    .timeline-day {
+        height: 58px;
+
+        padding: 3px 1px;
+    }
+
+
+    .timeline-day-number {
+        width: 21px;
+        height: 21px;
+
+        font-size: 11px;
+    }
+
+
+    .timeline-day-status {
+        font-size: 6px;
+    }
+
+
+    .timeline-day-time {
+        font-size: 5px;
+    }
+
+
+    .timeline-legend {
+        gap: 6px 8px;
+    }
+
+
+    .timeline-legend span {
+        font-size: 7px;
+    }
+
+}
